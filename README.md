@@ -1,5 +1,5 @@
 <h3>🔭 Currently maintaining</h3> 
-<p>A Laravel application at our company.</p>
+<p>Laravel applications at our company.</p>
 
 <h3>👩🏻‍💻 Learning</h3>
 <p>MERN stack development with GraphQL and TypeScript.</p>
