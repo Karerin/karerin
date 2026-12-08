@@ -5,13 +5,47 @@
 <p>MERN stack development with GraphQL and TypeScript.</p>
 
 <h3>🌱 Final project</h3>
-<p>From my Udemy Intermediate course: <a href="https://getbuy.rf.gd" target="_blank">GetBuy</a></p>
+<p>From my Udemy Intermediate course: 
 
 <h3>👨‍💻 My projects</h3>
 <ul>
-  <li><a href="https://github.com/Karerin" target="_blank">GitHub</a> (Web applications)</li>
-  <li><a href="https://gitlab.com/CarylLynBual" target="_blank">GitLab</a> (Desktop applications)</li>
+  <li> (Web applications)</li>
+  <li> (Desktop applications)</li>
 </ul>
+
+Hi, I'm Caryl Lyn! 👋
+
+I'm a software developer with experience in maintaining and debugging business applications, particularly Laravel-based systems and Delphi desktop applications.
+
+I enjoy understanding existing systems, tracing application workflows, troubleshooting issues, and improving software functionality.
+
+👩🏻‍💻 Currently Learning
+
+MERN Stack Development
+
+React and TypeScript
+
+Node.js and Express.js
+
+MongoDB and Mongoose
+
+GraphQL and Apollo Client
+
+🛠️ Professional Experience
+
+Laravel / PHP: Maintained and enhanced HRIS applications, including payroll-related features, attendance, and employee management workflows.
+
+Delphi / Object Pascal: Developed and maintained desktop applications, including hospital information system modules.
+
+Database Management: Worked with MySQL and InterBase, including database troubleshooting and relationship analysis.
+
+🚀 Projects
+
+<a href="https://getbuy.rf.gd" target="_blank">GetBuy</a></p> – An e-commerce project developed as part of my Udemy intermediate course.
+
+<a href="https://github.com/Karerin" target="_blank">GitHub</a> – Web application projects.
+
+<a href="https://gitlab.com/CarylLynBual" target="_blank">GitLab</a> – Desktop application projects.
 
 
 # 💻 Tech Stack:
