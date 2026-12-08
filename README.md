@@ -1,51 +1,71 @@
-<h3>🔭 Currently maintaining</h3> 
-<p>Laravel applications at our company.</p>
+<h2>Hi, I'm Caryl Lyn! 👋</h2>
 
-<h3>👩🏻‍💻 Learning</h3>
-<p>MERN stack development with GraphQL and TypeScript.</p>
+<p>
+  I'm a software developer with experience in maintaining and debugging
+  business applications, particularly Laravel-based systems and Delphi
+  desktop applications.
+</p>
 
-<h3>🌱 Final project</h3>
-<p>From my Udemy Intermediate course: 
+<p>
+  I enjoy understanding existing systems, tracing application workflows,
+  troubleshooting issues, and improving software functionality.
+</p>
 
-<h3>👨‍💻 My projects</h3>
+<hr>
+
+<h3>👩🏻‍💻 Currently Learning</h3>
+
 <ul>
-  <li> (Web applications)</li>
-  <li> (Desktop applications)</li>
+  <li>MERN Stack Development</li>
+  <li>React and TypeScript</li>
+  <li>Node.js and Express.js</li>
+  <li>MongoDB and Mongoose</li>
+  <li>GraphQL and Apollo Client</li>
 </ul>
 
-Hi, I'm Caryl Lyn! 👋
+<h3>🛠️ Professional Experience</h3>
 
-I'm a software developer with experience in maintaining and debugging business applications, particularly Laravel-based systems and Delphi desktop applications.
+<ul>
+  <li>
+    <strong>Laravel / PHP</strong>
+    <p>
+      Maintained and enhanced HRIS applications, including payroll-related
+      features, attendance, and employee management workflows.
+    </p>
+  </li>
+  <li>
+    <strong>Delphi / Object Pascal</strong>
+    <p>
+      Developed and maintained desktop applications, including hospital
+      information system modules.
+    </p>
+  </li>
+  <li>
+    <strong>Database Management</strong>
+    <p>
+      Worked with MySQL and InterBase, including database troubleshooting
+      and relationship analysis.
+    </p>
+  </li>
+</ul>
 
-I enjoy understanding existing systems, tracing application workflows, troubleshooting issues, and improving software functionality.
+<h3>🚀 Projects & Development Platforms</h3>
 
-👩🏻‍💻 Currently Learning
+<ul>
+  <li>
+    <a href="https://getbuy.rf.gd" target="_blank">GetBuy</a>
+    – An e-commerce project developed as part of my Udemy intermediate course.
+  </li>
+  <li>
+    <a href="https://github.com/Karerin" target="_blank">GitHub</a>
+    – Web application projects.
+  </li>
+  <li>
+    <a href="https://gitlab.com/CarylLynBual" target="_blank">GitLab</a>
+    – Desktop application projects.
+  </li>
+</ul>
 
-MERN Stack Development
-
-React and TypeScript
-
-Node.js and Express.js
-
-MongoDB and Mongoose
-
-GraphQL and Apollo Client
-
-🛠️ Professional Experience
-
-Laravel / PHP: Maintained and enhanced HRIS applications, including payroll-related features, attendance, and employee management workflows.
-
-Delphi / Object Pascal: Developed and maintained desktop applications, including hospital information system modules.
-
-Database Management: Worked with MySQL and InterBase, including database troubleshooting and relationship analysis.
-
-🚀 Projects
-
-<a href="https://getbuy.rf.gd" target="_blank">GetBuy</a></p> – An e-commerce project developed as part of my Udemy intermediate course.
-
-<a href="https://github.com/Karerin" target="_blank">GitHub</a> – Web application projects.
-
-<a href="https://gitlab.com/CarylLynBual" target="_blank">GitLab</a> – Desktop application projects.
 
 
 # 💻 Tech Stack:
